@@ -1,4 +1,4 @@
-# Welcome to the incompetent-Psych-engine wiki!
+# Welcome to the incompetent! Psych Engine wiki!
 
 
 ## Things you should know:
