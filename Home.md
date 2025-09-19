@@ -1,7 +1,7 @@
-### Welcome to the incompetent-Psych-engine wiki!
+#Welcome to the incompetent-Psych-engine wiki!
 
 
-# Things you should know:
+##Things you should know:
 
 
 - As of `0.5.1`, the engine can only load **1 song script at a time**. 
